@@ -46,6 +46,3 @@ Join here: https://discord.gg/GnbswNdu9D
 
 ### License
 * Distributed under the GPL v3 License.
-
-image because someguyondlsc kept ragebaiting me:
-<img width="813" height="306" alt="image" src="https://github.com/user-attachments/assets/fd9d5fcb-17ff-48ce-8439-c65b61a04340" />
